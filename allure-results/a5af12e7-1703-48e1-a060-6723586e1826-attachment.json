@@ -1,0 +1,21 @@
+{
+  "args": {}, 
+  "data": "{\"message\": \"Hello API\"}", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip,deflate,br", 
+    "Authorization": "Bearer my_test_token_123", 
+    "Content-Length": "24", 
+    "Content-Type": "application/json", 
+    "Host": "httpbin.org", 
+    "User-Agent": "Playwright/1.56.1 (arm64; macOS 26.1) python/3.13", 
+    "X-Amzn-Trace-Id": "Root=1-691d9088-76175b1932faa6bc0fdddb76"
+  }, 
+  "json": {
+    "message": "Hello API"
+  }, 
+  "origin": "27.5.79.27", 
+  "url": "https://httpbin.org/post"
+}

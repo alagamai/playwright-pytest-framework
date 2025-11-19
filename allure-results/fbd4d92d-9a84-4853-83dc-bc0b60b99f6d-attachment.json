@@ -1,0 +1,17 @@
+{
+  "server": "nginx/1.16.1",
+  "date": "Wed, 19 Nov 2025 09:40:21 GMT",
+  "content-type": "application/json; charset=utf-8",
+  "content-length": "177",
+  "connection": "keep-alive",
+  "vary": "accept-encoding",
+  "content-encoding": "gzip",
+  "cache-control": "max-age=0, private, must-revalidate",
+  "x-request-id": "GHlfCQ3AGhXUepl7-TyB",
+  "access-control-allow-credentials": "true",
+  "access-control-allow-origin": "*",
+  "access-control-expose-headers": "x-rate-limit-limit,x-rate-limit-remaining,x-rate-limit-reset",
+  "x-rate-limit-limit": "100",
+  "x-rate-limit-remaining": "77",
+  "x-rate-limit-reset": "51579"
+}

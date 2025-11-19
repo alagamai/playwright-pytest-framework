@@ -1,0 +1,21 @@
+{
+  "args": {}, 
+  "data": "{\"name\": \"Meena\", \"role\": \"Manager\"}", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip,deflate,br", 
+    "Content-Length": "36", 
+    "Content-Type": "application/json", 
+    "Host": "httpbin.org", 
+    "User-Agent": "Playwright/1.56.1 (arm64; macOS 26.1) python/3.13", 
+    "X-Amzn-Trace-Id": "Root=1-691d9097-5e72c45778287a404ebda364"
+  }, 
+  "json": {
+    "name": "Meena", 
+    "role": "Manager"
+  }, 
+  "origin": "27.5.79.27", 
+  "url": "https://httpbin.org/post"
+}

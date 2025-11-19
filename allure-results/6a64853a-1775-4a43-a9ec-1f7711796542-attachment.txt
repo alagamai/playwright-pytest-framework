@@ -1,0 +1,9 @@
+Columns: 3
+Column 1 Header: ID
+Column 2 Header: Name
+Column 3 Header: Role
+Rows: 4
+Row 1: ['ID', 'Name', 'Role']
+Row 2: ['1', 'Alice', 'Admin']
+Row 3: ['2', 'Bob', 'User']
+Row 4: ['3', 'Charlie', 'Manager']

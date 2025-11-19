@@ -1,0 +1,848 @@
+MSBuild version 17.7.1+971bf70db for .NET
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Maxsip.Shared -> /Volumes/D Storage Drive/local-host-maxsip/Maxsip/Maxsip.System/Maxsip.Functions/bin/output/Maxsip.Shared.dll
+  Maxsip.Functions -> /Volumes/D Storage Drive/local-host-maxsip/Maxsip/Maxsip.System/Maxsip.Functions/bin/output/Maxsip.Functions.dll
+  Determining projects to restore...
+  Restored /tmp/qv4nykjp.5y5/WorkerExtensions.csproj (in 227 ms).
+  WorkerExtensions -> /tmp/qv4nykjp.5y5/buildout/Microsoft.Azure.Functions.Worker.Extensions.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.90
+
+
+                  %%%%%%
+                 %%%%%%
+            @   %%%%%%    @
+          @@   %%%%%%      @@
+       @@@    %%%%%%%%%%%    @@@
+     @@      %%%%%%%%%%        @@
+       @@         %%%%       @@
+         @@      %%%       @@
+           @@    %%      @@
+                %%
+                %
+
+
+Azure Functions Core Tools
+Core Tools Version:       4.0.5312 Commit hash: N/A  (64-bit)
+Function Runtime Version: 4.23.2.21220
+
+[2023-09-11T13:52:46.518Z] Found /Volumes/D Storage Drive/local-host-maxsip/Maxsip/Maxsip.System/Maxsip.Functions/Maxsip.Functions.csproj. Using for user secrets file configuration.
+[2023-09-11T13:52:46.811Z] Building host: version spec: , startup suppressed: 'False', configuration suppressed: 'False', startup operation id: '148619c8-e709-4025-b4b2-025b1da93d97'
+[2023-09-11T13:52:46.813Z] Reading host configuration file '/Volumes/D Storage Drive/local-host-maxsip/Maxsip/Maxsip.System/Maxsip.Functions/bin/output/host.json'
+[2023-09-11T13:52:46.813Z] Host configuration file read:
+[2023-09-11T13:52:46.813Z] {
+[2023-09-11T13:52:46.813Z]   "version": "2.0",
+[2023-09-11T13:52:46.813Z]   "logging": {
+[2023-09-11T13:52:46.813Z]     "applicationInsights": {
+[2023-09-11T13:52:46.813Z]       "samplingSettings": {
+[2023-09-11T13:52:46.813Z]         "isEnabled": true,
+[2023-09-11T13:52:46.813Z]         "excludedTypes": "Request"
+[2023-09-11T13:52:46.813Z]       }
+[2023-09-11T13:52:46.813Z]     }
+[2023-09-11T13:52:46.813Z]   }
+[2023-09-11T13:52:46.813Z] }
+[2023-09-11T13:52:46.835Z] Failed to initialize worker provider for: /usr/local/lib/node_modules/azure-functions-core-tools/bin/workers/python
+[2023-09-11T13:52:46.835Z] Microsoft.Azure.WebJobs.Script: Architecture Arm64 is not supported for language python.
+[2023-09-11T13:52:46.848Z] Loading extensions from /Volumes/D Storage Drive/local-host-maxsip/Maxsip/Maxsip.System/Maxsip.Functions/bin/output. BundleConfigured: False, PrecompiledFunctionApp: False, LegacyBundle: False
+[2023-09-11T13:52:46.848Z] Script Startup resetting load context with base path: '/Volumes/D Storage Drive/local-host-maxsip/Maxsip/Maxsip.System/Maxsip.Functions/bin/output/.azurefunctions'.
+[2023-09-11T13:52:46.849Z] Loading startup extension 'Startup'
+[2023-09-11T13:52:46.877Z] Loaded extension 'Startup' (1.0.0.0)
+[2023-09-11T13:52:46.890Z] Reading host configuration file '/Volumes/D Storage Drive/local-host-maxsip/Maxsip/Maxsip.System/Maxsip.Functions/bin/output/host.json'
+[2023-09-11T13:52:46.891Z] Host configuration file read:
+[2023-09-11T13:52:46.891Z] {
+[2023-09-11T13:52:46.891Z]   "version": "2.0",
+[2023-09-11T13:52:46.891Z]   "logging": {
+[2023-09-11T13:52:46.891Z]     "applicationInsights": {
+[2023-09-11T13:52:46.891Z]       "samplingSettings": {
+[2023-09-11T13:52:46.891Z]         "isEnabled": true,
+[2023-09-11T13:52:46.891Z]         "excludedTypes": "Request"
+[2023-09-11T13:52:46.891Z]       }
+[2023-09-11T13:52:46.891Z]     }
+[2023-09-11T13:52:46.891Z]   }
+[2023-09-11T13:52:46.891Z] }
+[2023-09-11T13:52:47.084Z] Failed to initialize worker provider for: /usr/local/lib/node_modules/azure-functions-core-tools/bin/workers/python
+[2023-09-11T13:52:47.084Z] Microsoft.Azure.WebJobs.Script: Architecture Arm64 is not supported for language python.
+[2023-09-11T13:52:47.137Z] Initializing Warmup Extension.
+[2023-09-11T13:52:47.168Z] Initializing Host. OperationId: '148619c8-e709-4025-b4b2-025b1da93d97'.
+[2023-09-11T13:52:47.174Z] Host initialization: ConsecutiveErrors=0, StartupCount=1, OperationId=148619c8-e709-4025-b4b2-025b1da93d97
+[2023-09-11T13:52:47.205Z] Loading functions metadata
+[2023-09-11T13:52:47.206Z] Reading functions metadata
+[2023-09-11T13:52:47.207Z] 0 functions found
+[2023-09-11T13:52:47.219Z] Reading functions metadata
+[2023-09-11T13:52:47.261Z] 2 functions found
+[2023-09-11T13:52:47.262Z] 146 functions loaded
+[2023-09-11T13:52:47.267Z] LoggerFilterOptions
+[2023-09-11T13:52:47.267Z] {
+[2023-09-11T13:52:47.267Z]   "MinLevel": "None",
+[2023-09-11T13:52:47.267Z]   "Rules": [
+[2023-09-11T13:52:47.267Z]     {
+[2023-09-11T13:52:47.267Z]       "ProviderName": null,
+[2023-09-11T13:52:47.267Z]       "CategoryName": null,
+[2023-09-11T13:52:47.267Z]       "LogLevel": null,
+[2023-09-11T13:52:47.267Z]       "Filter": "<AddFilter>b__0"
+[2023-09-11T13:52:47.267Z]     },
+[2023-09-11T13:52:47.267Z]     {
+[2023-09-11T13:52:47.267Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2023-09-11T13:52:47.267Z]       "CategoryName": null,
+[2023-09-11T13:52:47.267Z]       "LogLevel": "None",
+[2023-09-11T13:52:47.267Z]       "Filter": null
+[2023-09-11T13:52:47.267Z]     },
+[2023-09-11T13:52:47.267Z]     {
+[2023-09-11T13:52:47.267Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2023-09-11T13:52:47.267Z]       "CategoryName": null,
+[2023-09-11T13:52:47.267Z]       "LogLevel": null,
+[2023-09-11T13:52:47.267Z]       "Filter": "<AddFilter>b__0"
+[2023-09-11T13:52:47.267Z]     },
+[2023-09-11T13:52:47.267Z]     {
+[2023-09-11T13:52:47.267Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2023-09-11T13:52:47.267Z]       "CategoryName": null,
+[2023-09-11T13:52:47.267Z]       "LogLevel": null,
+[2023-09-11T13:52:47.267Z]       "Filter": "<AddFilter>b__0"
+[2023-09-11T13:52:47.267Z]     }
+[2023-09-11T13:52:47.267Z]   ]
+[2023-09-11T13:52:47.267Z] }
+[2023-09-11T13:52:47.267Z] LoggerFilterOptions
+[2023-09-11T13:52:47.267Z] {
+[2023-09-11T13:52:47.267Z]   "MinLevel": "None",
+[2023-09-11T13:52:47.267Z]   "Rules": [
+[2023-09-11T13:52:47.267Z]     {
+[2023-09-11T13:52:47.267Z]       "ProviderName": null,
+[2023-09-11T13:52:47.267Z]       "CategoryName": null,
+[2023-09-11T13:52:47.267Z]       "LogLevel": null,
+[2023-09-11T13:52:47.267Z]       "Filter": "<AddFilter>b__0"
+[2023-09-11T13:52:47.267Z]     },
+[2023-09-11T13:52:47.267Z]     {
+[2023-09-11T13:52:47.267Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2023-09-11T13:52:47.267Z]       "CategoryName": null,
+[2023-09-11T13:52:47.267Z]       "LogLevel": "None",
+[2023-09-11T13:52:47.267Z]       "Filter": null
+[2023-09-11T13:52:47.267Z]     },
+[2023-09-11T13:52:47.267Z]     {
+[2023-09-11T13:52:47.267Z]       "ProviderName": "Microsoft.Azure.WebJobs.Script.WebHost.Diagnostics.SystemLoggerProvider",
+[2023-09-11T13:52:47.267Z]       "CategoryName": null,
+[2023-09-11T13:52:47.267Z]       "LogLevel": null,
+[2023-09-11T13:52:47.267Z]       "Filter": "<AddFilter>b__0"
+[2023-09-11T13:52:47.267Z]     },
+[2023-09-11T13:52:47.267Z]     {
+[2023-09-11T13:52:47.267Z]       "ProviderName": "Azure.Functions.Cli.Diagnostics.ColoredConsoleLoggerProvider",
+[2023-09-11T13:52:47.267Z]       "CategoryName": null,
+[2023-09-11T13:52:47.267Z]       "LogLevel": null,
+[2023-09-11T13:52:47.267Z]       "Filter": "<AddFilter>b__0"
+[2023-09-11T13:52:47.267Z]     }
+[2023-09-11T13:52:47.267Z]   ]
+[2023-09-11T13:52:47.267Z] }
+[2023-09-11T13:52:47.267Z] ConcurrencyOptions
+[2023-09-11T13:52:47.267Z] {
+[2023-09-11T13:52:47.267Z]   "DynamicConcurrencyEnabled": false,
+[2023-09-11T13:52:47.267Z]   "MaximumFunctionConcurrency": 500,
+[2023-09-11T13:52:47.267Z]   "CPUThreshold": 0.8,
+[2023-09-11T13:52:47.267Z]   "SnapshotPersistenceEnabled": true
+[2023-09-11T13:52:47.267Z] }
+[2023-09-11T13:52:47.267Z] FunctionResultAggregatorOptions
+[2023-09-11T13:52:47.267Z] {
+[2023-09-11T13:52:47.267Z]   "BatchSize": 1000,
+[2023-09-11T13:52:47.267Z]   "FlushTimeout": "00:00:30",
+[2023-09-11T13:52:47.267Z]   "IsEnabled": true
+[2023-09-11T13:52:47.268Z] }
+[2023-09-11T13:52:47.268Z] SingletonOptions
+[2023-09-11T13:52:47.268Z] {
+[2023-09-11T13:52:47.268Z]   "LockPeriod": "00:00:15",
+[2023-09-11T13:52:47.268Z]   "ListenerLockPeriod": "00:00:15",
+[2023-09-11T13:52:47.268Z]   "LockAcquisitionTimeout": "10675199.02:48:05.4775807",
+[2023-09-11T13:52:47.268Z]   "LockAcquisitionPollingInterval": "00:00:05",
+[2023-09-11T13:52:47.268Z]   "ListenerLockRecoveryPollingInterval": "00:01:00"
+[2023-09-11T13:52:47.268Z] }
+[2023-09-11T13:52:47.268Z] ScaleOptions
+[2023-09-11T13:52:47.268Z] {
+[2023-09-11T13:52:47.268Z]   "ScaleMetricsMaxAge": "00:02:00",
+[2023-09-11T13:52:47.268Z]   "ScaleMetricsSampleInterval": "00:00:10",
+[2023-09-11T13:52:47.268Z]   "MetricsPurgeEnabled": true,
+[2023-09-11T13:52:47.268Z]   "IsTargetScalingEnabled": true,
+[2023-09-11T13:52:47.268Z]   "IsRuntimeScalingEnabled": false
+[2023-09-11T13:52:47.268Z] }
+[2023-09-11T13:52:47.268Z] Starting JobHost
+[2023-09-11T13:52:47.270Z] Starting Host (HostId=alagammaismacbookpro-1510920738, InstanceId=17b221ca-1513-4e6f-8023-d81c88e55dbb, Version=4.23.2.21220, ProcessId=86113, AppDomainId=1, InDebugMode=False, InDiagnosticMode=False, FunctionsExtensionVersion=(null))
+[2023-09-11T13:52:47.305Z] Generating 146 job function(s)
+[2023-09-11T13:52:47.423Z] Found the following functions:
+[2023-09-11T13:52:47.423Z] Host.Functions.QuerySIM
+[2023-09-11T13:52:47.423Z] Host.Functions.QueryUsage
+[2023-09-11T13:52:47.423Z] Host.Functions.Reconnect
+[2023-09-11T13:52:47.423Z] Host.Functions.RemoveHotline
+[2023-09-11T13:52:47.423Z] Host.Functions.RemoveLine
+[2023-09-11T13:52:47.423Z] Host.Functions.RenderOAuth2Redirect
+[2023-09-11T13:52:47.423Z] Host.Functions.RenderOpenApiDocument
+[2023-09-11T13:52:47.423Z] Host.Functions.RenderSwaggerDocument
+[2023-09-11T13:52:47.423Z] Host.Functions.RenderSwaggerUI
+[2023-09-11T13:52:47.423Z] Host.Functions.SelAccountDetails
+[2023-09-11T13:52:47.423Z] Host.Functions.SendEmail
+[2023-09-11T13:52:47.423Z] Host.Functions.ShipStation_Create_Label_Order_Async
+[2023-09-11T13:52:47.423Z] Host.Functions.ShipStation_Create_Shipment_Label_Async
+[2023-09-11T13:52:47.423Z] Host.Functions.ShipStation_Create_Update_Multiple_Orders_Async
+[2023-09-11T13:52:47.423Z] Host.Functions.ShipStation_Create_Update_Order_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_Deactivate_Store_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_Delete_Order_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_Get_Carrier_Info_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_Get_Customer_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_Get_Order_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_Get_Product_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_Get_Store_Info_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_Get_Store_Refresh_Status_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_Hold_Order_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_List_Account_Tags_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_List_Carriers_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_List_Customers_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_List_Orders_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_List_Orders_By_Tag_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_List_Packages_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_List_Products_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_List_Services_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_List_Shipments_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_List_Stores_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_List_Warehouses
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_Mark_As_Shipped_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_Reactivate_Store_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_Refresh_Store_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_Register_Account_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_Shipment_GetRates_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_Update_Product_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.ShipStation_Void_Shipment_Label_Async
+[2023-09-11T13:52:47.424Z] Host.Functions.Signup
+[2023-09-11T13:52:47.424Z] Host.Functions.SubmitResolutionRequest
+[2023-09-11T13:52:47.424Z] Host.Functions.SubscriberNvTransfer
+[2023-09-11T13:52:47.424Z] Host.Functions.SubscriberTransfer
+[2023-09-11T13:52:47.424Z] Host.Functions.SubscriberVerify
+[2023-09-11T13:52:47.424Z] Host.Functions.SwapESN
+[2023-09-11T13:52:47.424Z] Host.Functions.SwapMDN
+[2023-09-11T13:52:47.424Z] Host.Functions.Test_Outbound_IP
+[2023-09-11T13:52:47.424Z] Host.Functions.UpdateDuplicateSubscriber
+[2023-09-11T13:52:47.424Z] Host.Functions.UpdateE911Address
+[2023-09-11T13:52:47.424Z] Host.Functions.UpdateInvoice
+[2023-09-11T13:52:47.424Z] Host.Functions.UpdatePaymentCard
+[2023-09-11T13:52:47.424Z] Host.Functions.UpdateSubscriber
+[2023-09-11T13:52:47.424Z] Host.Functions.UpdateSubscriberAsync
+[2023-09-11T13:52:47.424Z] Host.Functions.UploadDocument
+[2023-09-11T13:52:47.424Z] Host.Functions.ValidatePort
+[2023-09-11T13:52:47.424Z] Host.Functions.ValidatePortOutEligibility
+[2023-09-11T13:52:47.424Z] Host.Functions.VerifyUser
+[2023-09-11T13:52:47.424Z] Host.Functions.VoicemailPasswordReset
+[2023-09-11T13:52:47.424Z] Host.Functions.Activate
+[2023-09-11T13:52:47.424Z] Host.Functions.AddAffirmation
+[2023-09-11T13:52:47.424Z] Host.Functions.AddInvoice
+[2023-09-11T13:52:47.424Z] Host.Functions.AddLog
+[2023-09-11T13:52:47.424Z] Host.Functions.AddNewChannel
+[2023-09-11T13:52:47.424Z] Host.Functions.AddNewClecs
+[2023-09-11T13:52:47.424Z] Host.Functions.AddNewLine
+[2023-09-11T13:52:47.424Z] Host.Functions.AddNewReason
+[2023-09-11T13:52:47.424Z] Host.Functions.AddNewSubscriberAsync
+[2023-09-11T13:52:47.424Z] Host.Functions.AddPaymentCard
+[2023-09-11T13:52:47.424Z] Host.Functions.AddSubscriberDeviceAndAssignOrder
+[2023-09-11T13:52:47.424Z] Host.Functions.AddSubscriberNote
+[2023-09-11T13:52:47.424Z] Host.Functions.AddSubscriberOrderWithEBBData
+[2023-09-11T13:52:47.424Z] Host.Functions.AddWFC
+[2023-09-11T13:52:47.424Z] Host.Functions.AdjustBalance
+[2023-09-11T13:52:47.424Z] Host.Functions.AdjustMultipleBalance
+[2023-09-11T13:52:47.424Z] Host.Functions.CancelDeviceLocation
+[2023-09-11T13:52:47.424Z] Host.Functions.CancelPortIn
+[2023-09-11T13:52:47.424Z] Host.Functions.CancelPurchase
+[2023-09-11T13:52:47.424Z] Host.Functions.CARDKNOX_CC_ADJUST_ASYNC
+[2023-09-11T13:52:47.424Z] Host.Functions.CARDKNOX_CC_AUTH_ONLY_ASYNC
+[2023-09-11T13:52:47.424Z] Host.Functions.CARDKNOX_CC_CAPTURE_ASYNC
+[2023-09-11T13:52:47.424Z] Host.Functions.CARDKNOX_CC_CREDIT_ASYNC
+[2023-09-11T13:52:47.424Z] Host.Functions.CARDKNOX_CC_POST_AUTH_ASYNC
+[2023-09-11T13:52:47.424Z] Host.Functions.CARDKNOX_CC_REFUND_ASYNC
+[2023-09-11T13:52:47.424Z] Host.Functions.CARDKNOX_CC_SAVE_ASYNC
+[2023-09-11T13:52:47.424Z] Host.Functions.CARDKNOX_CC_VOID_ASYNC
+[2023-09-11T13:52:47.424Z] Host.Functions.CARDKNOX_CC_VOID_REFUND_ASYNC
+[2023-09-11T13:52:47.424Z] Host.Functions.CARDKNOX_CC_VOID_RELEASE_ASYNC
+[2023-09-11T13:52:47.424Z] Host.Functions.CARDKNOX_Charge
+[2023-09-11T13:52:47.424Z] Host.Functions.ChangePlan
+[2023-09-11T13:52:47.424Z] Host.Functions.ChangeVoicemailLanguage
+[2023-09-11T13:52:47.424Z] Host.Functions.ConfirmLinkup
+[2023-09-11T13:52:47.424Z] Host.Functions.DeEnrollDuplicateSubscriber
+[2023-09-11T13:52:47.424Z] Host.Functions.DeEnrollSubscriber
+[2023-09-11T13:52:47.424Z] Host.Functions.DeleteInvoice
+[2023-09-11T13:52:47.424Z] Host.Functions.DeletePaymentCard
+[2023-09-11T13:52:47.424Z] Host.Functions.Disconnect
+[2023-09-11T13:52:47.424Z] Host.Functions.EBBEnrollAndActivateDevice
+[2023-09-11T13:52:47.424Z] Host.Functions.EbbpDeEnrollSubscriber
+[2023-09-11T13:52:47.424Z] Host.Functions.EbbpEnrollSubscriber
+[2023-09-11T13:52:47.424Z] Host.Functions.EbbpSubscriberTransfer
+[2023-09-11T13:52:47.424Z] Host.Functions.EbbpSubscriberVerify
+[2023-09-11T13:52:47.424Z] Host.Functions.EbbpUpdateSubscriber
+[2023-09-11T13:52:47.424Z] Host.Functions.EbcaEligibilityCheck
+[2023-09-11T13:52:47.424Z] Host.Functions.EbcaStatusCheck
+[2023-09-11T13:52:47.424Z] Host.Functions.EnrollSubscriber
+[2023-09-11T13:52:47.424Z] Host.Functions.FetchChannels
+[2023-09-11T13:52:47.424Z] Host.Functions.FetchClecs
+[2023-09-11T13:52:47.424Z] Host.Functions.FetchLogs
+[2023-09-11T13:52:47.424Z] Host.Functions.FetchReasons
+[2023-09-11T13:52:47.424Z] Host.Functions.GetAgentInfo
+[2023-09-11T13:52:47.424Z] Host.Functions.GetBalanceInformation
+[2023-09-11T13:52:47.424Z] Host.Functions.GetBatch
+[2023-09-11T13:52:47.424Z] Host.Functions.GetCoverage2
+[2023-09-11T13:52:47.424Z] Host.Functions.GetCoverageInformation
+[2023-09-11T13:52:47.424Z] Host.Functions.GetEligibilityProgramCodes
+[2023-09-11T13:52:47.424Z] Host.Functions.GetIlecRequestReport
+[2023-09-11T13:52:47.424Z] Host.Functions.GetInvoice
+[2023-09-11T13:52:47.424Z] Host.Functions.GetInvoices
+[2023-09-11T13:52:47.424Z] Host.Functions.GetNextSubscriberAsync
+[2023-09-11T13:52:47.424Z] Host.Functions.GetPaymentCard
+[2023-09-11T13:52:47.424Z] Host.Functions.GetPaymentCards
+[2023-09-11T13:52:47.424Z] Host.Functions.GetPrevSubscriberAsync
+[2023-09-11T13:52:47.424Z] Host.Functions.GetServiceInfo
+[2023-09-11T13:52:47.424Z] Host.Functions.Google_Address_Validation
+[2023-09-11T13:52:47.424Z] Host.Functions.GrabMxRecords
+[2023-09-11T13:52:47.424Z] Host.Functions.Hotline
+[2023-09-11T13:52:47.424Z] Host.Functions.ListSubscribersAsync
+[2023-09-11T13:52:47.424Z] Host.Functions.LogIn
+[2023-09-11T13:52:47.424Z] Host.Functions.ModifyPlan
+[2023-09-11T13:52:47.424Z] Host.Functions.ModifyPortIn
+[2023-09-11T13:52:47.424Z] Host.Functions.NationalVerifierEligibilityCheck
+[2023-09-11T13:52:47.424Z] Host.Functions.NvEligibilityCheck
+[2023-09-11T13:52:47.424Z] Host.Functions.NvEnrollSubscriber
+[2023-09-11T13:52:47.424Z] Host.Functions.NvStatusCheck
+[2023-09-11T13:52:47.424Z] Host.Functions.NvSubscriberVerify
+[2023-09-11T13:52:47.424Z] Host.Functions.NVUpdateSubscriber
+[2023-09-11T13:52:47.424Z] Host.Functions.PortInWithChangeMSISDN
+[2023-09-11T13:52:47.424Z] Host.Functions.PortOutValidation
+[2023-09-11T13:52:47.424Z] Host.Functions.PostBatch
+[2023-09-11T13:52:47.424Z] Host.Functions.PurchasePlan
+[2023-09-11T13:52:47.424Z] Host.Functions.QueryDevice
+[2023-09-11T13:52:47.424Z] Host.Functions.QueryHLR
+[2023-09-11T13:52:47.424Z] Host.Functions.QueryPortInStatus
+[2023-09-11T13:52:47.424Z] 
+[2023-09-11T13:52:47.430Z] HttpOptions
+[2023-09-11T13:52:47.430Z] {
+[2023-09-11T13:52:47.430Z]   "DynamicThrottlesEnabled": false,
+[2023-09-11T13:52:47.430Z]   "EnableChunkedRequestBinding": false,
+[2023-09-11T13:52:47.430Z]   "MaxConcurrentRequests": -1,
+[2023-09-11T13:52:47.430Z]   "MaxOutstandingRequests": -1,
+[2023-09-11T13:52:47.430Z]   "RoutePrefix": "api"
+[2023-09-11T13:52:47.430Z] }
+[2023-09-11T13:52:47.431Z] Initializing function HTTP routes
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/pwg/Activate' [post] to 'Activate'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/AddAffirmation' [post] to 'AddAffirmation'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/AddInvoice' [post] to 'AddInvoice'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/Logs/Add' [post] to 'AddLog'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/channels/New' [post] to 'AddNewChannel'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/clecs/New' [post] to 'AddNewClecs'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/pwg/AddNewLine' [post] to 'AddNewLine'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/reasons/New' [post] to 'AddNewReason'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/subscriber/New' [post] to 'AddNewSubscriberAsync'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/AddPaymentCard' [post] to 'AddPaymentCard'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/AddSubscriberDeviceAndAssignOrder' [post] to 'AddSubscriberDeviceAndAssignOrder'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/AddSubscriberNote' [post] to 'AddSubscriberNote'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/AddSubscriberOrderWithEBBData' [post] to 'AddSubscriberOrderWithEBBData'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/pwg/AddWFC' [post] to 'AddWFC'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/pwg/AdjustBalance' [post] to 'AdjustBalance'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/pwg/AdjustMultipleBalance' [post] to 'AdjustMultipleBalance'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/pwg/CancelDeviceLocation' [post] to 'CancelDeviceLocation'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/pwg/CancelPortIn' [post] to 'CancelPortIn'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/pwg/CancelPurchase' [post] to 'CancelPurchase'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/Cardknox/CCAdjustAsync' [post] to 'CARDKNOX_CC_ADJUST_ASYNC'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/Cardknox/CCAuthOnlyAsync' [post] to 'CARDKNOX_CC_AUTH_ONLY_ASYNC'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/Cardknox/CCCaptureAsync' [post] to 'CARDKNOX_CC_CAPTURE_ASYNC'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/Cardknox/CCCreditAsync' [post] to 'CARDKNOX_CC_CREDIT_ASYNC'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/Cardknox/CCPostAuthAsync' [post] to 'CARDKNOX_CC_POST_AUTH_ASYNC'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/Cardknox/CCRefundAsync' [post] to 'CARDKNOX_CC_REFUND_ASYNC'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/Cardknox/CCSaveAsync' [post] to 'CARDKNOX_CC_SAVE_ASYNC'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/Cardknox/CCVoidAsync' [post] to 'CARDKNOX_CC_VOID_ASYNC'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/Cardknox/CCVoidRefundAsync' [post] to 'CARDKNOX_CC_VOID_REFUND_ASYNC'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/Cardknox/CCVoidReleaseAsync' [post] to 'CARDKNOX_CC_VOID_RELEASE_ASYNC'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/Cardknox/Charge' [post] to 'CARDKNOX_Charge'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/pwg/ChangePlan' [post] to 'ChangePlan'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/pwg/ChangeVoicemailLang' [post] to 'ChangeVoicemailLanguage'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/nlad/ConfirmLinkup' [post] to 'ConfirmLinkup'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/nlad/DeEnrollDuplicateSubscriber' [post] to 'DeEnrollDuplicateSubscriber'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/nlad/DeEnrollSubscriber' [post] to 'DeEnrollSubscriber'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/DeleteInvoice' [post] to 'DeleteInvoice'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/DeletePaymentCard' [post] to 'DeletePaymentCard'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/pwg/Disconnect' [post] to 'Disconnect'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/EBBEnrollAndActivateDevice' [post] to 'EBBEnrollAndActivateDevice'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/ebbp/DeEnrollSubscriber' [post] to 'EbbpDeEnrollSubscriber'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/ebbp/EnrollSubscriber' [post] to 'EbbpEnrollSubscriber'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/ebbp/SubscriberTransfer' [post] to 'EbbpSubscriberTransfer'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/ebbp/SubscriberVerify' [post] to 'EbbpSubscriberVerify'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/ebbp/UpdateSubscriber' [post] to 'EbbpUpdateSubscriber'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/ebca/EligibilityCheck' [post] to 'EbcaEligibilityCheck'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/ebca/StatusCheck' [post] to 'EbcaStatusCheck'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/nlad/EnrollSubscriber' [post] to 'EnrollSubscriber'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/channels/Fetch' [get] to 'FetchChannels'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/clecs/Fetch' [get] to 'FetchClecs'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/Logs/Fetch' [post] to 'FetchLogs'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/reasons/Fetch' [get] to 'FetchReasons'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/GetAgentInfo' [post] to 'GetAgentInfo'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/pwg/querybalance' [post] to 'GetBalanceInformation'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/nlad/GetBatch' [get,post] to 'GetBatch'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/pwg/GetCoverage2' [post] to 'GetCoverage2'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/pwg/GetCoverageInformation' [post] to 'GetCoverageInformation'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/nlad/EligibilityPrograms' [get,post] to 'GetEligibilityProgramCodes'
+[2023-09-11T13:52:47.431Z] Mapped function route 'api/GetIlecRequestReport' [post] to 'GetIlecRequestReport'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/GetInvoice' [post] to 'GetInvoice'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/GetInvoices' [get] to 'GetInvoices'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/subscriber/Next' [get,post] to 'GetNextSubscriberAsync'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/GetPaymentCard' [post] to 'GetPaymentCard'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/GetPaymentCards' [get] to 'GetPaymentCards'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/subscriber/Prev' [get,post] to 'GetPrevSubscriberAsync'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/GetServiceInfo' [post] to 'GetServiceInfo'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/address/Validate' [post] to 'Google_Address_Validation'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/channels/Grab' [post] to 'GrabMxRecords'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/Hotline' [post] to 'Hotline'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/ListSubscribersAsync' [get] to 'ListSubscribersAsync'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/user/Login' [post] to 'LogIn'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/ModifyPlan' [post] to 'ModifyPlan'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/ModifyPort' [post] to 'ModifyPortIn'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/NationalVerifierEligibilityCheck' [post] to 'NationalVerifierEligibilityCheck'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/nv/EligibilityCheck' [post] to 'NvEligibilityCheck'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/nlad/NvEnrollSubscriber' [post] to 'NvEnrollSubscriber'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/nv/StatusCheck' [post] to 'NvStatusCheck'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/nlad/NvSubscriberVerify' [get,post] to 'NvSubscriberVerify'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/nlad/NVUpdateSubscriber' [post] to 'NVUpdateSubscriber'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/PortInWithChangeMSISDN' [post] to 'PortInWithChangeMSISDN'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/PortOutValidation' [post] to 'PortOutValidation'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/nlad/PostBatch' [get,post] to 'PostBatch'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/PurchasePlan' [post] to 'PurchasePlan'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/querydevice' [post] to 'QueryDevice'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/queryhlr' [post] to 'QueryHLR'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/QueryPortInStatus' [post] to 'QueryPortInStatus'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/QuerySim' [post] to 'QuerySIM'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/queryusage' [post] to 'QueryUsage'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/Reconnect' [post] to 'Reconnect'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/RemoveHotline' [post] to 'RemoveHotline'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/RemoveLine' [post] to 'RemoveLine'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/oauth2-redirect.html' [GET] to 'RenderOAuth2Redirect'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/openapi/{version}.{extension}' [GET] to 'RenderOpenApiDocument'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/swagger.{extension}' [GET] to 'RenderSwaggerDocument'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/swagger/ui' [GET] to 'RenderSwaggerUI'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/SelAccountDetails' [post] to 'SelAccountDetails'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/email/send' [post] to 'SendEmail'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/orders/CreateLabel' [post] to 'ShipStation_Create_Label_Order_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/shipments/CreateLabel' [post] to 'ShipStation_Create_Shipment_Label_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/orders/CreateMultiLabels' [post] to 'ShipStation_Create_Update_Multiple_Orders_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/orders/CreateUpdate' [post] to 'ShipStation_Create_Update_Order_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/stores/Deactivate' [post] to 'ShipStation_Deactivate_Store_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/orders/Delete' [delete] to 'ShipStation_Delete_Order_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/carriers/Get' [get,post] to 'ShipStation_Get_Carrier_Info_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/customers/Get' [get,post] to 'ShipStation_Get_Customer_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/orders/Get' [get,post] to 'ShipStation_Get_Order_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/products/Get' [get,post] to 'ShipStation_Get_Product_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/stores/Get' [get,post] to 'ShipStation_Get_Store_Info_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/ShipStation_Get_Store_Refresh_Status_Async' [get] to 'ShipStation_Get_Store_Refresh_Status_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/orders/HoldUntil' [post] to 'ShipStation_Hold_Order_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/ShipStation_List_Account_Tags_Async' [get] to 'ShipStation_List_Account_Tags_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/Carriers' [get] to 'ShipStation_List_Carriers_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/Customers' [get,post] to 'ShipStation_List_Customers_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/Orders' [get,post] to 'ShipStation_List_Orders_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/ordergs/Get' [get] to 'ShipStation_List_Orders_By_Tag_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/Packages' [post] to 'ShipStation_List_Packages_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/Products' [get,post] to 'ShipStation_List_Products_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/Services' [post] to 'ShipStation_List_Services_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/Shipments' [get,post] to 'ShipStation_List_Shipments_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/Stores' [get,post] to 'ShipStation_List_Stores_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/Warehouses' [get] to 'ShipStation_List_Warehouses'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/orders/MarkAsShipped' [post] to 'ShipStation_Mark_As_Shipped_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/ShipStation_Reactivate_Store_Async' [post] to 'ShipStation_Reactivate_Store_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/ShipStation_Refresh_Store_Async' [post] to 'ShipStation_Refresh_Store_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/account/Register' [post] to 'ShipStation_Register_Account_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/shipments/GetRates' [post] to 'ShipStation_Shipment_GetRates_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/products/Update' [put] to 'ShipStation_Update_Product_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/shipstation/shipments/VoidLabel' [post] to 'ShipStation_Void_Shipment_Label_Async'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/Signup' [post] to 'Signup'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/nlad/SubmitResolutionRequest' [post] to 'SubmitResolutionRequest'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/nlad/SubscriberNvTransfer' [post] to 'SubscriberNvTransfer'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/nlad/SubscriberTransfer' [post] to 'SubscriberTransfer'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/nlad/SubscriberVerify' [post] to 'SubscriberVerify'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/SwapESN' [post] to 'SwapESN'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/SwapMDN' [post] to 'SwapMDN'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/Test_Outbound_IP' [get] to 'Test_Outbound_IP'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/nlad/UpdateDuplicateSubscriber' [post] to 'UpdateDuplicateSubscriber'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/UpdateE911Address' [post] to 'UpdateE911Address'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/UpdateInvoice' [post] to 'UpdateInvoice'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/UpdatePaymentCard' [post] to 'UpdatePaymentCard'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/nlad/UpdateSubscriber' [post] to 'UpdateSubscriber'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/subscriber/Save' [put] to 'UpdateSubscriberAsync'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/UploadDocument' [post] to 'UploadDocument'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/pwg/ValidatePort' [post] to 'ValidatePort'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/ValidatePortOutEligibility' [post] to 'ValidatePortOutEligibility'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/VerifyUser' [get,post] to 'VerifyUser'
+[2023-09-11T13:52:47.432Z] Mapped function route 'api/VoicemailPasswordReset' [post] to 'VoicemailPasswordReset'
+[2023-09-11T13:52:47.432Z] 
+[2023-09-11T13:52:47.438Z] Host initialized (162ms)
+[2023-09-11T13:52:47.439Z] Host started (169ms)
+[2023-09-11T13:52:47.439Z] Job host started
+
+Functions:
+
+	Activate: [POST] http://localhost:7026/api/pwg/Activate
+
+	AddAffirmation: [POST] http://localhost:7026/api/AddAffirmation
+
+	AddInvoice: [POST] http://localhost:7026/api/AddInvoice
+
+	AddLog: [POST] http://localhost:7026/api/Logs/Add
+
+	AddNewChannel: [POST] http://localhost:7026/api/channels/New
+
+	AddNewClecs: [POST] http://localhost:7026/api/clecs/New
+
+	AddNewLine: [POST] http://localhost:7026/api/pwg/AddNewLine
+
+	AddNewReason: [POST] http://localhost:7026/api/reasons/New
+
+	AddNewSubscriberAsync: [POST] http://localhost:7026/api/subscriber/New
+
+	AddPaymentCard: [POST] http://localhost:7026/api/AddPaymentCard
+
+	AddSubscriberDeviceAndAssignOrder: [POST] http://localhost:7026/api/AddSubscriberDeviceAndAssignOrder
+
+	AddSubscriberNote: [POST] http://localhost:7026/api/AddSubscriberNote
+
+	AddSubscriberOrderWithEBBData: [POST] http://localhost:7026/api/AddSubscriberOrderWithEBBData
+
+	AddWFC: [POST] http://localhost:7026/api/pwg/AddWFC
+
+	AdjustBalance: [POST] http://localhost:7026/api/pwg/AdjustBalance
+
+	AdjustMultipleBalance: [POST] http://localhost:7026/api/pwg/AdjustMultipleBalance
+
+	CancelDeviceLocation: [POST] http://localhost:7026/api/pwg/CancelDeviceLocation
+
+	CancelPortIn: [POST] http://localhost:7026/api/pwg/CancelPortIn
+
+	CancelPurchase: [POST] http://localhost:7026/api/pwg/CancelPurchase
+
+	CARDKNOX_CC_ADJUST_ASYNC: [POST] http://localhost:7026/api/Cardknox/CCAdjustAsync
+
+	CARDKNOX_CC_AUTH_ONLY_ASYNC: [POST] http://localhost:7026/api/Cardknox/CCAuthOnlyAsync
+
+	CARDKNOX_CC_CAPTURE_ASYNC: [POST] http://localhost:7026/api/Cardknox/CCCaptureAsync
+
+	CARDKNOX_CC_CREDIT_ASYNC: [POST] http://localhost:7026/api/Cardknox/CCCreditAsync
+
+	CARDKNOX_CC_POST_AUTH_ASYNC: [POST] http://localhost:7026/api/Cardknox/CCPostAuthAsync
+
+	CARDKNOX_CC_REFUND_ASYNC: [POST] http://localhost:7026/api/Cardknox/CCRefundAsync
+
+	CARDKNOX_CC_SAVE_ASYNC: [POST] http://localhost:7026/api/Cardknox/CCSaveAsync
+
+	CARDKNOX_CC_VOID_ASYNC: [POST] http://localhost:7026/api/Cardknox/CCVoidAsync
+
+	CARDKNOX_CC_VOID_REFUND_ASYNC: [POST] http://localhost:7026/api/Cardknox/CCVoidRefundAsync
+
+	CARDKNOX_CC_VOID_RELEASE_ASYNC: [POST] http://localhost:7026/api/Cardknox/CCVoidReleaseAsync
+
+	CARDKNOX_Charge: [POST] http://localhost:7026/api/Cardknox/Charge
+
+	ChangePlan: [POST] http://localhost:7026/api/pwg/ChangePlan
+
+	ChangeVoicemailLanguage: [POST] http://localhost:7026/api/pwg/ChangeVoicemailLang
+
+	ConfirmLinkup: [POST] http://localhost:7026/api/nlad/ConfirmLinkup
+
+	DeEnrollDuplicateSubscriber: [POST] http://localhost:7026/api/nlad/DeEnrollDuplicateSubscriber
+
+	DeEnrollSubscriber: [POST] http://localhost:7026/api/nlad/DeEnrollSubscriber
+
+	DeleteInvoice: [POST] http://localhost:7026/api/DeleteInvoice
+
+	DeletePaymentCard: [POST] http://localhost:7026/api/DeletePaymentCard
+
+	Disconnect: [POST] http://localhost:7026/api/pwg/Disconnect
+
+	EBBEnrollAndActivateDevice: [POST] http://localhost:7026/api/EBBEnrollAndActivateDevice
+
+	EbbpDeEnrollSubscriber: [POST] http://localhost:7026/api/ebbp/DeEnrollSubscriber
+
+	EbbpEnrollSubscriber: [POST] http://localhost:7026/api/ebbp/EnrollSubscriber
+
+	EbbpSubscriberTransfer: [POST] http://localhost:7026/api/ebbp/SubscriberTransfer
+
+	EbbpSubscriberVerify: [POST] http://localhost:7026/api/ebbp/SubscriberVerify
+
+	EbbpUpdateSubscriber: [POST] http://localhost:7026/api/ebbp/UpdateSubscriber
+
+	EbcaEligibilityCheck: [POST] http://localhost:7026/api/ebca/EligibilityCheck
+
+	EbcaStatusCheck: [POST] http://localhost:7026/api/ebca/StatusCheck
+
+	EnrollSubscriber: [POST] http://localhost:7026/api/nlad/EnrollSubscriber
+
+	FetchChannels: [GET] http://localhost:7026/api/channels/Fetch
+
+	FetchClecs: [GET] http://localhost:7026/api/clecs/Fetch
+
+	FetchLogs: [POST] http://localhost:7026/api/Logs/Fetch
+
+	FetchReasons: [GET] http://localhost:7026/api/reasons/Fetch
+
+	GetAgentInfo: [POST] http://localhost:7026/api/GetAgentInfo
+
+	GetBalanceInformation: [POST] http://localhost:7026/api/pwg/querybalance
+
+	GetBatch: [GET,POST] http://localhost:7026/api/nlad/GetBatch
+
+	GetCoverage2: [POST] http://localhost:7026/api/pwg/GetCoverage2
+
+	GetCoverageInformation: [POST] http://localhost:7026/api/pwg/GetCoverageInformation
+
+	GetEligibilityProgramCodes: [GET,POST] http://localhost:7026/api/nlad/EligibilityPrograms
+
+	GetIlecRequestReport: [POST] http://localhost:7026/api/GetIlecRequestReport
+
+	GetInvoice: [POST] http://localhost:7026/api/GetInvoice
+
+	GetInvoices: [GET] http://localhost:7026/api/GetInvoices
+
+	GetNextSubscriberAsync: [GET,POST] http://localhost:7026/api/subscriber/Next
+
+	GetPaymentCard: [POST] http://localhost:7026/api/GetPaymentCard
+
+	GetPaymentCards: [GET] http://localhost:7026/api/GetPaymentCards
+
+	GetPrevSubscriberAsync: [GET,POST] http://localhost:7026/api/subscriber/Prev
+
+	GetServiceInfo: [POST] http://localhost:7026/api/pwg/GetServiceInfo
+
+	Google_Address_Validation: [POST] http://localhost:7026/api/address/Validate
+
+	GrabMxRecords: [POST] http://localhost:7026/api/channels/Grab
+
+	Hotline: [POST] http://localhost:7026/api/pwg/Hotline
+
+	ListSubscribersAsync: [GET] http://localhost:7026/api/ListSubscribersAsync
+
+	LogIn: [POST] http://localhost:7026/api/user/Login
+
+	ModifyPlan: [POST] http://localhost:7026/api/ModifyPlan
+
+	ModifyPortIn: [POST] http://localhost:7026/api/pwg/ModifyPort
+
+	NationalVerifierEligibilityCheck: [POST] http://localhost:7026/api/NationalVerifierEligibilityCheck
+
+	NvEligibilityCheck: [POST] http://localhost:7026/api/nv/EligibilityCheck
+
+	NvEnrollSubscriber: [POST] http://localhost:7026/api/nlad/NvEnrollSubscriber
+
+	NvStatusCheck: [POST] http://localhost:7026/api/nv/StatusCheck
+
+	NvSubscriberVerify: [GET,POST] http://localhost:7026/api/nlad/NvSubscriberVerify
+
+	NVUpdateSubscriber: [POST] http://localhost:7026/api/nlad/NVUpdateSubscriber
+
+	PortInWithChangeMSISDN: [POST] http://localhost:7026/api/pwg/PortInWithChangeMSISDN
+
+	PortOutValidation: [POST] http://localhost:7026/api/pwg/PortOutValidation
+
+	PostBatch: [GET,POST] http://localhost:7026/api/nlad/PostBatch
+
+	PurchasePlan: [POST] http://localhost:7026/api/pwg/PurchasePlan
+
+	QueryDevice: [POST] http://localhost:7026/api/pwg/querydevice
+
+	QueryHLR: [POST] http://localhost:7026/api/pwg/queryhlr
+
+	QueryPortInStatus: [POST] http://localhost:7026/api/pwg/QueryPortInStatus
+
+	QuerySIM: [POST] http://localhost:7026/api/pwg/QuerySim
+
+	QueryUsage: [POST] http://localhost:7026/api/pwg/queryusage
+
+	Reconnect: [POST] http://localhost:7026/api/pwg/Reconnect
+
+	RemoveHotline: [POST] http://localhost:7026/api/pwg/RemoveHotline
+
+	RemoveLine: [POST] http://localhost:7026/api/pwg/RemoveLine
+
+	RenderOAuth2Redirect: [GET] http://localhost:7026/api/oauth2-redirect.html
+
+	RenderOpenApiDocument: [GET] http://localhost:7026/api/openapi/{version}.{extension}
+
+	RenderSwaggerDocument: [GET] http://localhost:7026/api/swagger.{extension}
+
+	RenderSwaggerUI: [GET] http://localhost:7026/api/swagger/ui
+
+	SelAccountDetails: [POST] http://localhost:7026/api/SelAccountDetails
+
+	SendEmail: [POST] http://localhost:7026/api/email/send
+
+	ShipStation_Create_Label_Order_Async: [POST] http://localhost:7026/api/shipstation/orders/CreateLabel
+
+	ShipStation_Create_Shipment_Label_Async: [POST] http://localhost:7026/api/shipstation/shipments/CreateLabel
+
+	ShipStation_Create_Update_Multiple_Orders_Async: [POST] http://localhost:7026/api/shipstation/orders/CreateMultiLabels
+
+	ShipStation_Create_Update_Order_Async: [POST] http://localhost:7026/api/shipstation/orders/CreateUpdate
+
+	ShipStation_Deactivate_Store_Async: [POST] http://localhost:7026/api/shipstation/stores/Deactivate
+
+	ShipStation_Delete_Order_Async: [DELETE] http://localhost:7026/api/shipstation/orders/Delete
+
+	ShipStation_Get_Carrier_Info_Async: [GET,POST] http://localhost:7026/api/shipstation/carriers/Get
+
+	ShipStation_Get_Customer_Async: [GET,POST] http://localhost:7026/api/shipstation/customers/Get
+
+	ShipStation_Get_Order_Async: [GET,POST] http://localhost:7026/api/shipstation/orders/Get
+
+	ShipStation_Get_Product_Async: [GET,POST] http://localhost:7026/api/shipstation/products/Get
+
+	ShipStation_Get_Store_Info_Async: [GET,POST] http://localhost:7026/api/shipstation/stores/Get
+
+	ShipStation_Get_Store_Refresh_Status_Async: [GET] http://localhost:7026/api/ShipStation_Get_Store_Refresh_Status_Async
+
+	ShipStation_Hold_Order_Async: [POST] http://localhost:7026/api/shipstation/orders/HoldUntil
+
+	ShipStation_List_Account_Tags_Async: [GET] http://localhost:7026/api/ShipStation_List_Account_Tags_Async
+
+	ShipStation_List_Carriers_Async: [GET] http://localhost:7026/api/shipstation/Carriers
+
+	ShipStation_List_Customers_Async: [GET,POST] http://localhost:7026/api/shipstation/Customers
+
+	ShipStation_List_Orders_Async: [GET,POST] http://localhost:7026/api/shipstation/Orders
+
+	ShipStation_List_Orders_By_Tag_Async: [GET] http://localhost:7026/api/shipstation/ordergs/Get
+
+	ShipStation_List_Packages_Async: [POST] http://localhost:7026/api/shipstation/Packages
+
+	ShipStation_List_Products_Async: [GET,POST] http://localhost:7026/api/shipstation/Products
+
+	ShipStation_List_Services_Async: [POST] http://localhost:7026/api/shipstation/Services
+
+	ShipStation_List_Shipments_Async: [GET,POST] http://localhost:7026/api/shipstation/Shipments
+
+	ShipStation_List_Stores_Async: [GET,POST] http://localhost:7026/api/shipstation/Stores
+
+	ShipStation_List_Warehouses: [GET] http://localhost:7026/api/shipstation/Warehouses
+
+	ShipStation_Mark_As_Shipped_Async: [POST] http://localhost:7026/api/shipstation/orders/MarkAsShipped
+
+	ShipStation_Reactivate_Store_Async: [POST] http://localhost:7026/api/ShipStation_Reactivate_Store_Async
+
+	ShipStation_Refresh_Store_Async: [POST] http://localhost:7026/api/ShipStation_Refresh_Store_Async
+
+	ShipStation_Register_Account_Async: [POST] http://localhost:7026/api/shipstation/account/Register
+
+	ShipStation_Shipment_GetRates_Async: [POST] http://localhost:7026/api/shipstation/shipments/GetRates
+
+	ShipStation_Update_Product_Async: [PUT] http://localhost:7026/api/shipstation/products/Update
+
+	ShipStation_Void_Shipment_Label_Async: [POST] http://localhost:7026/api/shipstation/shipments/VoidLabel
+
+	Signup: [POST] http://localhost:7026/api/Signup
+
+	SubmitResolutionRequest: [POST] http://localhost:7026/api/nlad/SubmitResolutionRequest
+
+	SubscriberNvTransfer: [POST] http://localhost:7026/api/nlad/SubscriberNvTransfer
+
+	SubscriberTransfer: [POST] http://localhost:7026/api/nlad/SubscriberTransfer
+
+	SubscriberVerify: [POST] http://localhost:7026/api/nlad/SubscriberVerify
+
+	SwapESN: [POST] http://localhost:7026/api/pwg/SwapESN
+
+	SwapMDN: [POST] http://localhost:7026/api/pwg/SwapMDN
+
+	Test_Outbound_IP: [GET] http://localhost:7026/api/Test_Outbound_IP
+
+	UpdateDuplicateSubscriber: [POST] http://localhost:7026/api/nlad/UpdateDuplicateSubscriber
+
+	UpdateE911Address: [POST] http://localhost:7026/api/pwg/UpdateE911Address
+
+	UpdateInvoice: [POST] http://localhost:7026/api/UpdateInvoice
+
+	UpdatePaymentCard: [POST] http://localhost:7026/api/UpdatePaymentCard
+
+	UpdateSubscriber: [POST] http://localhost:7026/api/nlad/UpdateSubscriber
+
+	UpdateSubscriberAsync: [PUT] http://localhost:7026/api/subscriber/Save
+
+	UploadDocument: [POST] http://localhost:7026/api/UploadDocument
+
+	ValidatePort: [POST] http://localhost:7026/api/pwg/ValidatePort
+
+	ValidatePortOutEligibility: [POST] http://localhost:7026/api/ValidatePortOutEligibility
+
+	VerifyUser: [GET,POST] http://localhost:7026/api/VerifyUser
+
+	VoicemailPasswordReset: [POST] http://localhost:7026/api/VoicemailPasswordReset
+
+[2023-09-11T13:52:52.292Z] Host lock lease acquired by instance ID '000000000000000000000000DF1026DD'.
+[2023-09-11T13:52:57.496Z] {
+[2023-09-11T13:52:57.496Z]   "ProcessId": 86134,
+[2023-09-11T13:52:57.496Z]   "RuntimeIdentifier": "osx.14-arm64",
+[2023-09-11T13:52:57.496Z]   "WorkerVersion": "1.14.0.0",
+[2023-09-11T13:52:57.496Z]   "ProductVersion": "1.14.0\u002Be453de8d3856d60cef9c86b5d412817cea678340",
+[2023-09-11T13:52:57.496Z]   "FrameworkDescription": ".NET 7.0.10",
+[2023-09-11T13:52:57.496Z]   "OSDescription": "Darwin 23.0.0 Darwin Kernel Version 23.0.0: Tue Aug 22 02:13:26 PDT 2023; root:xnu-10002.1.11~16/RELEASE_ARM64_T6000",
+[2023-09-11T13:52:57.496Z]   "OSArchitecture": "Arm64",
+[2023-09-11T13:52:57.496Z]   "CommandLine": "\u0022/Volumes/D Storage Drive/local-host-maxsip/Maxsip/Maxsip.System/Maxsip.Functions/bin/output/Maxsip.Functions.dll\u0022 --host 127.0.0.1 --port 64827 --workerId fb445df7-3157-494a-832d-8b211b4ff837 --requestId 6fc0e81b-0e18-4484-90bb-fbdc4b458bcf --grpcMaxMessageLength 2147483647"
+[2023-09-11T13:52:57.496Z] }
+[2023-09-11T13:52:57.570Z] Worker process started and initialized.
+[2023-09-11T13:53:33.002Z] Executing HTTP request: {
+[2023-09-11T13:53:33.003Z]   requestId: "626ae64f-faa6-483d-bdeb-ff726b707dbd",
+[2023-09-11T13:53:33.003Z]   method: "GET",
+[2023-09-11T13:53:33.003Z]   userAgent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Safari/537.36",
+[2023-09-11T13:53:33.003Z]   uri: "/api/nlad/EligibilityPrograms"
+[2023-09-11T13:53:33.003Z] }
+[2023-09-11T13:53:33.103Z] Executing 'Functions.GetEligibilityProgramCodes' (Reason='This function was programmatically called via the host APIs.', Id=8786e7eb-c16e-4fb2-aea4-ab7645d0cc3a)
+[2023-09-11T13:53:33.170Z] EnvironmentCredential.GetToken was unable to retrieve an access token. Scopes: [ https://vault.azure.net/.default ] ParentRequestId: 6983adf8-9e90-439a-953e-8dea9c0983a8 Exception: Azure.Identity.CredentialUnavailableException (0x80131500): EnvironmentCredential authentication unavailable. Environment variables are not fully configured. See the troubleshooting guide for more information. https://aka.ms/azsdk/net/identity/environmentcredential/troubleshoot[2023-09-11T13:53:33.170Z] DefaultAzureCredential.GetToken invoked. Scopes: [ https://vault.azure.net/.default ] ParentRequestId: 6983adf8-9e90-439a-953e-8dea9c0983a8
+[2023-09-11T13:53:33.170Z] False MSAL 4.49.1.0 MSAL.NetCore .NET 7.0.10 Darwin 23.0.0 Darwin Kernel Version 23.0.0: Tue Aug 22 02:13:26 PDT 2023; root:xnu-10002.1.11~16/RELEASE_ARM64_T6000 [2023-09-11 13:53:33Z - 11c4703c-ff3e-418b-8da2-750199bedaaa] 
+[2023-09-11T13:53:33.170Z] False MSAL 4.49.1.0 MSAL.NetCore .NET 7.0.10 Darwin 23.0.0 Darwin Kernel Version 23.0.0: Tue Aug 22 02:13:26 PDT 2023; root:xnu-10002.1.11~16/RELEASE_ARM64_T6000 [2023-09-11 13:53:33Z - 11c4703c-ff3e-418b-8da2-750199bedaaa] MSAL MSAL.NetCore with assembly version '4.49.1.0'. CorrelationId(11c4703c-ff3e-418b-8da2-750199bedaaa)
+[2023-09-11T13:53:33.170Z] WorkloadIdentityCredential.GetToken was unable to retrieve an access token. Scopes: [ https://vault.azure.net/.default ] ParentRequestId: 6983adf8-9e90-439a-953e-8dea9c0983a8 Exception: Azure.Identity.CredentialUnavailableException (0x80131500): WorkloadIdentityCredential authentication unavailable. The workload options are not fully configured. See the troubleshooting guide for more information. https://aka.ms/azsdk/net/identity/workloadidentitycredential/troubleshoot
+[2023-09-11T13:53:33.170Z] False MSAL 4.49.1.0 MSAL.NetCore .NET 7.0.10 Darwin 23.0.0 Darwin Kernel Version 23.0.0: Tue Aug 22 02:13:26 PDT 2023; root:xnu-10002.1.11~16/RELEASE_ARM64_T6000 [2023-09-11 13:53:33Z - 11c4703c-ff3e-418b-8da2-750199bedaaa] === AcquireTokenForClientParameters ===
+[2023-09-11T13:53:33.170Z] ManagedIdentityCredential.GetToken invoked. Scopes: [ https://vault.azure.net/.default ] ParentRequestId: 6983adf8-9e90-439a-953e-8dea9c0983a8
+[2023-09-11T13:53:33.170Z] WorkloadIdentityCredential.GetToken invoked. Scopes: [ https://vault.azure.net/.default ] ParentRequestId: 6983adf8-9e90-439a-953e-8dea9c0983a8
+[2023-09-11T13:53:33.170Z] EnvironmentCredential.GetToken invoked. Scopes: [ https://vault.azure.net/.default ] ParentRequestId: 6983adf8-9e90-439a-953e-8dea9c0983a8
+[2023-09-11T13:53:33.170Z] False MSAL 4.49.1.0 MSAL.NetCore .NET 7.0.10 Darwin 23.0.0 Darwin Kernel Version 23.0.0: Tue Aug 22 02:13:26 PDT 2023; root:xnu-10002.1.11~16/RELEASE_ARM64_T6000 [2023-09-11 13:53:33Z - 11c4703c-ff3e-418b-8da2-750199bedaaa] === Token Acquisition (ClientCredentialRequest) started:
+
+[2023-09-11T13:53:33.170Z] False MSAL 4.49.1.0 MSAL.NetCore .NET 7.0.10 Darwin 23.0.0 Darwin Kernel Version 23.0.0: Tue Aug 22 02:13:26 PDT 2023; root:xnu-10002.1.11~16/RELEASE_ARM64_T6000 [2023-09-11 13:53:33Z - 11c4703c-ff3e-418b-8da2-750199bedaaa] [Region discovery] Not using a regional authority. 
+[2023-09-11T13:53:33.170Z] False MSAL 4.49.1.0 MSAL.NetCore .NET 7.0.10 Darwin 23.0.0 Darwin Kernel Version 23.0.0: Tue Aug 22 02:13:26 PDT 2023; root:xnu-10002.1.11~16/RELEASE_ARM64_T6000 [2023-09-11 13:53:33Z - 11c4703c-ff3e-418b-8da2-750199bedaaa] [Instance Discovery] Skipping Instance discovery because it is disabled. 
+[2023-09-11T13:53:33.170Z] Request [fe988405-8eb0-4861-98d9-b941b3d4e344] GET http://169.254.169.254/metadata/identity/oauth2/token?api-version=2018-02-01&resource=REDACTED
+[2023-09-11T13:53:33.170Z] Metadata:REDACTED
+[2023-09-11T13:53:33.170Z] x-ms-client-request-id:fe988405-8eb0-4861-98d9-b941b3d4e344
+[2023-09-11T13:53:33.170Z] 	 Scopes: https://vault.azure.net/.default
+[2023-09-11T13:53:33.170Z] 	Authority Host: login.microsoftonline.com
+[2023-09-11T13:53:33.170Z] SendX5C: False
+[2023-09-11T13:53:33.170Z] ForceRefresh: False
+[2023-09-11T13:53:33.170Z] x-ms-return-client-request-id:true
+[2023-09-11T13:53:33.170Z] === Request Data ===
+[2023-09-11T13:53:33.170Z] Authority Provided? - True
+[2023-09-11T13:53:33.170Z] Scopes - https://vault.azure.net/.default
+[2023-09-11T13:53:33.170Z] Extra Query Params Keys (space separated) - 
+[2023-09-11T13:53:33.170Z] ApiId - AcquireTokenForClient
+[2023-09-11T13:53:33.170Z] User-Agent:azsdk-net-Identity/1.9.0 (.NET 7.0.10; Darwin 23.0.0 Darwin Kernel Version 23.0.0: Tue Aug 22 02:13:26 PDT 2023; root:xnu-10002.1.11~16/RELEASE_ARM64_T6000)
+[2023-09-11T13:53:33.170Z] 
+[2023-09-11T13:53:33.170Z] client assembly: Azure.Identity
+[2023-09-11T13:53:33.170Z] IsConfidentialClient - True
+[2023-09-11T13:53:33.170Z] SendX5C - False
+[2023-09-11T13:53:33.170Z] LoginHint ? False
+[2023-09-11T13:53:33.170Z] IsBrokerConfigured - False
+[2023-09-11T13:53:33.170Z] HomeAccountId - False
+[2023-09-11T13:53:33.170Z] CorrelationId - 11c4703c-ff3e-418b-8da2-750199bedaaa
+[2023-09-11T13:53:33.170Z] UserAssertion set: False
+[2023-09-11T13:53:33.170Z] LongRunningOboCacheKey set: False
+[2023-09-11T13:53:33.170Z] Region configured: 
+[2023-09-11T13:53:33.170Z] 
+[2023-09-11T13:53:34.172Z] Request [fe988405-8eb0-4861-98d9-b941b3d4e344] exception System.Threading.Tasks.TaskCanceledException: The operation was cancelled because it exceeded the configured timeout of 0:00:01. Network timeout can be adjusted in ClientOptions.Retry.NetworkTimeout.
+[2023-09-11T13:53:34.172Z]  ---> System.Threading.Tasks.TaskCanceledException: A task was canceled.
+[2023-09-11T13:53:34.172Z]    at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+[2023-09-11T13:53:34.172Z]    at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+[2023-09-11T13:53:34.172Z]    at Azure.Core.Pipeline.HttpClientTransport.ProcessAsync(HttpMessage message, Boolean async)
+[2023-09-11T13:53:34.173Z]    at Azure.Core.Pipeline.HttpPipelineTransportPolicy.ProcessAsync(HttpMessage message, ReadOnlyMemory`1 pipeline)
+[2023-09-11T13:53:34.174Z]    at Azure.Core.Pipeline.ResponseBodyPolicy.ProcessAsync(HttpMessage message, ReadOnlyMemory`1 pipeline, Boolean async)
+[2023-09-11T13:53:34.174Z]    --- End of inner exception stack trace ---
+[2023-09-11T13:53:34.174Z]    at Azure.Core.Pipeline.ResponseBodyPolicy.ThrowIfCancellationRequestedOrTimeout(CancellationToken originalToken, CancellationToken timeoutToken, Exception inner, TimeSpan timeout)
+[2023-09-11T13:53:34.174Z]    at Azure.Core.Pipeline.ResponseBodyPolicy.ProcessAsync(HttpMessage message, ReadOnlyMemory`1 pipeline, Boolean async)
+[2023-09-11T13:53:34.174Z]    at Azure.Core.Pipeline.LoggingPolicy.ProcessAsync(HttpMessage message, ReadOnlyMemory`1 pipeline, Boolean async)
+[2023-09-11T13:53:35.130Z] Request [fe988405-8eb0-4861-98d9-b941b3d4e344] attempt number 1 took 01.0s
+[2023-09-11T13:53:35.130Z] Request [fe988405-8eb0-4861-98d9-b941b3d4e344] GET http://169.254.169.254/metadata/identity/oauth2/token?api-version=2018-02-01&resource=REDACTED
+[2023-09-11T13:53:35.130Z] Metadata:REDACTED
+[2023-09-11T13:53:35.130Z] x-ms-client-request-id:fe988405-8eb0-4861-98d9-b941b3d4e344
+[2023-09-11T13:53:35.130Z] x-ms-return-client-request-id:true
+[2023-09-11T13:53:35.130Z] User-Agent:azsdk-net-Identity/1.9.0 (.NET 7.0.10; Darwin 23.0.0 Darwin Kernel Version 23.0.0: Tue Aug 22 02:13:26 PDT 2023; root:xnu-10002.1.11~16/RELEASE_ARM64_T6000)
+[2023-09-11T13:53:35.130Z] client assembly: Azure.Identity
+[2023-09-11T13:53:41.509Z] Stopping host...

@@ -1,0 +1,4 @@
+{
+  "X-Custom-Header": "PlaywrightTest",
+  "Content-Type": "application/json"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "Wed, 19 Nov 2025 09:40:22 GMT",
+  "content-type": "application/json",
+  "transfer-encoding": "chunked",
+  "connection": "keep-alive",
+  "access-control-allow-origin": "*",
+  "charset": "UTF-8",
+  "server": "cloudflare",
+  "vary": "Accept-Encoding",
+  "x-cache": "hit",
+  "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=4SatL6hzo35KKZElnzPsnY46DcUTTaup%2BVQH4mYy2IwMR6w2vinqKCvgUOfBeZggOvkCDeBDv3f4S2VLNrWOZ8KAP1a7gL03%2FXaw18M%2BpJI%3D\"}]}",
+  "last-modified": "Wed, 19 Nov 2025 08:50:32 GMT",
+  "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+  "age": "1979",
+  "cache-control": "max-age=14400",
+  "cf-cache-status": "HIT",
+  "content-encoding": "br",
+  "cf-ray": "9a0ebee68b780ced-HKG"
+}

@@ -1,0 +1,22 @@
+{
+  "args": {}, 
+  "data": "{\"name\": \"Alagamai\", \"role\": \"QA Engineer\"}", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip,deflate,br", 
+    "Content-Length": "43", 
+    "Content-Type": "application/json", 
+    "Host": "httpbin.org", 
+    "User-Agent": "Playwright/1.56.1 (arm64; macOS 26.1) python/3.13", 
+    "X-Amzn-Trace-Id": "Root=1-691d9087-277a6b1b0f4ab30e74da0291", 
+    "X-Custom-Header": "PlaywrightTest"
+  }, 
+  "json": {
+    "name": "Alagamai", 
+    "role": "QA Engineer"
+  }, 
+  "origin": "27.5.79.27", 
+  "url": "https://httpbin.org/post"
+}

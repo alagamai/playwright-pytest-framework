@@ -1,0 +1,21 @@
+{
+  "args": {}, 
+  "data": "{\"name\": \"Alagamai\", \"role\": \"Senior QA\"}", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip,deflate,br", 
+    "Content-Length": "41", 
+    "Content-Type": "application/json", 
+    "Host": "httpbin.org", 
+    "User-Agent": "Playwright/1.56.1 (arm64; macOS 26.1) python/3.13", 
+    "X-Amzn-Trace-Id": "Root=1-691d908b-29b4171e6fa1e364409d8258"
+  }, 
+  "json": {
+    "name": "Alagamai", 
+    "role": "Senior QA"
+  }, 
+  "origin": "27.5.79.27", 
+  "url": "https://httpbin.org/put"
+}

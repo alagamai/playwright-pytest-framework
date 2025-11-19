@@ -1,0 +1,9 @@
+{
+  "date": "Wed, 19 Nov 2025 09:40:39 GMT",
+  "content-type": "application/json",
+  "content-length": "558",
+  "connection": "keep-alive",
+  "server": "gunicorn/19.9.0",
+  "access-control-allow-origin": "*",
+  "access-control-allow-credentials": "true"
+}

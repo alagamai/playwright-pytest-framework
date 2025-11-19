@@ -1,0 +1,5 @@
+python app.py
+
+playwright codegen http://localhost:5001
+
+

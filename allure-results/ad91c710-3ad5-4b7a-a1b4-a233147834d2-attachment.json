@@ -1,0 +1,16 @@
+{
+  "args": {}, 
+  "data": "", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip,deflate,br", 
+    "Host": "httpbin.org", 
+    "User-Agent": "Playwright/1.56.1 (arm64; macOS 26.1) python/3.13", 
+    "X-Amzn-Trace-Id": "Root=1-691d908d-23ce19c82e8b89b003c3a87f"
+  }, 
+  "json": null, 
+  "origin": "27.5.79.27", 
+  "url": "https://httpbin.org/delete"
+}

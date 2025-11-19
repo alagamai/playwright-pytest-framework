@@ -1,0 +1,19 @@
+<h2>Upload File</h2>
+
+{% if message %}
+<script>
+    alert("{{ message }}");
+</script>
+{% endif %}
+
+<form method="POST" enctype="multipart/form-data" onsubmit="return confirmUpload()">
+  <input type="file" name="file" required><br><br>
+  <button type="submit">Upload</button>
+</form>
+
+<script>
+function confirmUpload() {
+    return confirm("Do you want to upload this file?");
+}
+</script>
+
